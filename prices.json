@@ -1,0 +1,94 @@
+{
+ "as_of": "2027-01-02T17:38:31Z",
+ "source": "Yahoo Finance",
+ "items": [
+  {
+   "id": "BRENT",
+   "name": "Brent",
+   "unit": "US$/bbl",
+   "price": 90.26,
+   "prev": 90.15,
+   "dp": 0.12
+  },
+  {
+   "id": "WTI",
+   "name": "WTI",
+   "unit": "US$/bbl",
+   "price": 80.64,
+   "prev": 79.89,
+   "dp": 0.94
+  },
+  {
+   "id": "NATGAS",
+   "name": "Henry Hub gas",
+   "unit": "US$/MMBtu",
+   "price": 2.697,
+   "prev": 2.987,
+   "dp": -9.71
+  },
+  {
+   "id": "GOLD",
+   "name": "Gold",
+   "unit": "US$/oz",
+   "price": 3588.9,
+   "prev": 3603.1,
+   "dp": -0.39
+  },
+  {
+   "id": "SILVER",
+   "name": "Silver",
+   "unit": "US$/oz",
+   "price": 42.54,
+   "prev": 41.553,
+   "dp": 2.38
+  },
+  {
+   "id": "COPPER",
+   "name": "Copper",
+   "unit": "US$/lb",
+   "price": 6.026,
+   "prev": 5.395,
+   "dp": 11.7
+  },
+  {
+   "id": "PLATINUM",
+   "name": "Platinum",
+   "unit": "US$/oz",
+   "price": 1450.9,
+   "prev": 1367.5,
+   "dp": 6.1
+  },
+  {
+   "id": "PALLADIUM",
+   "name": "Palladium",
+   "unit": "US$/oz",
+   "price": 951.5,
+   "prev": 910.5,
+   "dp": 4.5
+  },
+  {
+   "id": "USDCAD",
+   "name": "USD/CAD",
+   "unit": "",
+   "price": 1.4464,
+   "prev": 1.4424,
+   "dp": 0.28
+  },
+  {
+   "id": "UST10",
+   "name": "US 10-yr",
+   "unit": "yield",
+   "price": 5.2,
+   "prev": 5.056,
+   "dp": 2.85
+  },
+  {
+   "id": "WCS",
+   "name": "WCS (est.)",
+   "unit": "US$/bbl, WTI less US$15 house diff.",
+   "price": 65.64,
+   "prev": 64.89,
+   "dp": 1.16
+  }
+ ]
+}
